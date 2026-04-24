@@ -1,0 +1,79 @@
+{
+  "certifications": [
+    {
+      "id": "cert-1",
+      "name": "Google Cybersecurity",
+      "issuer": "Google",
+      "issueDate": "2024",
+      "expiryDate": "Never",
+      "credentialId": "N/A",
+      "verifyUrl": "https://coursera.org",
+      "category": "Cloud",
+      "level": "Intermediate",
+      "badgeColor": "#4285F4",
+      "logo": "/images/certs/google.png",
+      "skills": ["Linux", "SQL", "SIEM", "Python", "Security"],
+      "description": "Applied Linux, SQL, SIEM, and Python automation for network security."
+    },
+    {
+      "id": "cert-2",
+      "name": "Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "issueDate": "2024",
+      "expiryDate": "Never",
+      "credentialId": "N/A",
+      "verifyUrl": "https://microsoft.com",
+      "category": "AI/ML",
+      "level": "Beginner",
+      "badgeColor": "#00aaff",
+      "logo": "/images/certs/microsoft.png",
+      "skills": ["AI/ML workflows", "Cloud deployment", "Responsible AI"],
+      "description": "Validated AI/ML workflows, cloud deployment, and responsible AI."
+    },
+    {
+      "id": "cert-3",
+      "name": "Data Analytics with Tableau",
+      "issuer": "IBM",
+      "issueDate": "2024",
+      "expiryDate": "Never",
+      "credentialId": "N/A",
+      "verifyUrl": "https://ibm.com",
+      "category": "Database",
+      "level": "Intermediate",
+      "badgeColor": "#0f62fe",
+      "logo": "/images/certs/ibm.png",
+      "skills": ["Tableau", "SQL analytics", "Big Data trends"],
+      "description": "Optimized Tableau dashboards, executed SQL analytics, and interpreted Big Data trends."
+    },
+    {
+      "id": "cert-4",
+      "name": "Software Engineering Simulation",
+      "issuer": "Goldman Sachs",
+      "issueDate": "2024",
+      "expiryDate": "Never",
+      "credentialId": "N/A",
+      "verifyUrl": "https://theforage.com",
+      "category": "Development",
+      "level": "Advanced",
+      "badgeColor": "#729ecc",
+      "logo": "/images/certs/gs.png",
+      "skills": ["Password cracking", "Vulnerability assessment", "Cryptography"],
+      "description": "Performed password cracking, vulnerability assessment, and cryptography analysis using Hashcat; identified MD5 weaknesses and recommended bcrypt."
+    },
+    {
+      "id": "cert-5",
+      "name": "Data Analytics Simulation",
+      "issuer": "Deloitte",
+      "issueDate": "2024",
+      "expiryDate": "Never",
+      "credentialId": "N/A",
+      "verifyUrl": "https://theforage.com",
+      "category": "Database",
+      "level": "Intermediate",
+      "badgeColor": "#86bc25",
+      "logo": "/images/certs/deloitte.png",
+      "skills": ["SQL", "Tableau", "KPI tracking", "Data-driven insights"],
+      "description": "Automated SQL-based data workflows, reducing manual work by 40+ hrs/month, and created Tableau dashboards to track KPIs."
+    }
+  ]
+}

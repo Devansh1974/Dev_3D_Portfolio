@@ -1,0 +1,54 @@
+{
+  "categories": [
+    {
+      "name": "Programming",
+      "color": "#4444ff",
+      "skills": [
+        { "name": "Python", "level": 90, "yearsExp": 2, "icon": "python" },
+        { "name": "Java", "level": 85, "yearsExp": 2, "icon": "java" },
+        { "name": "JavaScript", "level": 90, "yearsExp": 2, "icon": "javascript" },
+        { "name": "DSA", "level": 95, "yearsExp": 3, "icon": "code" }
+      ]
+    },
+    {
+      "name": "Frontend",
+      "color": "#8844ff",
+      "skills": [
+        { "name": "React.js", "level": 90, "yearsExp": 2, "icon": "react" },
+        { "name": "HTML", "level": 95, "yearsExp": 2, "icon": "html5" },
+        { "name": "CSS", "level": 90, "yearsExp": 2, "icon": "css3" },
+        { "name": "Tailwind CSS", "level": 95, "yearsExp": 2, "icon": "tailwind" },
+        { "name": "Bootstrap", "level": 85, "yearsExp": 2, "icon": "bootstrap" }
+      ]
+    },
+    {
+      "name": "Backend",
+      "color": "#00ffcc",
+      "skills": [
+        { "name": "Node.js", "level": 85, "yearsExp": 2, "icon": "nodedotjs" },
+        { "name": "Express.js", "level": 85, "yearsExp": 2, "icon": "express" }
+      ]
+    },
+    {
+      "name": "Databases & Tools",
+      "color": "#ffaa44",
+      "skills": [
+        { "name": "MongoDB", "level": 85, "yearsExp": 2, "icon": "mongodb" },
+        { "name": "Git", "level": 90, "yearsExp": 2, "icon": "git" },
+        { "name": "GitHub", "level": 90, "yearsExp": 2, "icon": "github" },
+        { "name": "Tableau", "level": 75, "yearsExp": 1, "icon": "tableau" },
+        { "name": "Figma", "level": 80, "yearsExp": 1, "icon": "figma" },
+        { "name": "Postman", "level": 85, "yearsExp": 2, "icon": "postman" }
+      ]
+    },
+    {
+      "name": "Soft Skills",
+      "color": "#ffffff",
+      "skills": [
+        { "name": "Leadership", "level": 95, "yearsExp": 3, "icon": "users" },
+        { "name": "Team Collaboration", "level": 90, "yearsExp": 3, "icon": "users" },
+        { "name": "Agile Methodologies", "level": 85, "yearsExp": 2, "icon": "git" }
+      ]
+    }
+  ]
+}

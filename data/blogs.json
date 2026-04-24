@@ -1,0 +1,48 @@
+{
+  "blogs": [
+    {
+      "title": "Building a Real-Time Sync Engine with WebSockets and Redis",
+      "platform": "Dev.to",
+      "url": "https://dev.to",
+      "coverImage": "/images/blogs/blog-1.png",
+      "publishDate": "February 2024",
+      "readTime": "8 min read",
+      "tags": ["Node.js", "WebSockets", "Redis", "System Design"],
+      "likes": 342,
+      "views": "18K"
+    },
+    {
+      "title": "Why I Switched from Redux to Zustand (and Never Looked Back)",
+      "platform": "Dev.to",
+      "url": "https://dev.to",
+      "coverImage": "/images/blogs/blog-2.png",
+      "publishDate": "December 2023",
+      "readTime": "6 min read",
+      "tags": ["React", "State Management", "Zustand", "Redux"],
+      "likes": 215,
+      "views": "12K"
+    },
+    {
+      "title": "Next.js 14 App Router — Everything You Need to Know",
+      "platform": "Hashnode",
+      "url": "https://hashnode.com",
+      "coverImage": "/images/blogs/blog-3.png",
+      "publishDate": "October 2023",
+      "readTime": "10 min read",
+      "tags": ["Next.js", "React", "App Router", "TypeScript"],
+      "likes": 478,
+      "views": "32K"
+    },
+    {
+      "title": "Implementing RAG: From Zero to Production LLM Applications",
+      "platform": "Medium",
+      "url": "https://medium.com",
+      "coverImage": "/images/blogs/blog-4.png",
+      "publishDate": "March 2024",
+      "readTime": "12 min read",
+      "tags": ["AI/ML", "LangChain", "RAG", "Python"],
+      "likes": 589,
+      "views": "28K"
+    }
+  ]
+}

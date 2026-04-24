@@ -1,0 +1,34 @@
+{
+  "education": [
+    {
+      "institution": "Alliance University / Kalvium",
+      "logo": "/images/edu/college.png",
+      "degree": "B.Tech",
+      "field": "Computer Science (Software Product Engineering)",
+      "startYear": "2024",
+      "endYear": "2028",
+      "cgpa": "9.0 / 10",
+      "location": "Bengaluru, India",
+      "achievements": [
+        "Secretary, Microsoft Azure Developer Community",
+        "Google Student Ambassador",
+        "Won CodeSangram Hackathon with an LLM-powered solution",
+        "Solved 100+ coding problems on HackerRank & LeetCode",
+        "Published 10+ technical articles reaching 2k+ readers"
+      ],
+      "relevantCourses": [
+        "Data Structures & Algorithms",
+        "Full Stack Development",
+        "Object-Oriented Programming",
+        "Database Management",
+        "Cloud Architecture",
+        "Machine Learning"
+      ],
+      "activities": [
+        "Microsoft Azure Community Lead",
+        "Google Student Ambassador",
+        "Hackathon Winner"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "experiences": [
+    {
+      "id": "exp-1",
+      "company": "Kalvium",
+      "logo": "/images/companies/startup.png",
+      "role": "Full-Stack Work-Integrated Learning",
+      "type": "Internship",
+      "startDate": "Jul 2024",
+      "endDate": "Present",
+      "duration": "10+ months",
+      "location": "Bengaluru, India",
+      "description": "Engineered and delivered 5+ full-stack applications simulating client projects using MERN stack, REST APIs, and cloud platforms.",
+      "techStack": ["MERN", "Netlify", "Render", "CI/CD", "Git"],
+      "achievements": [
+        "Engineered 5+ full-stack applications simulating client projects",
+        "Streamlined CI/CD workflows, improving deployment efficiency by 30%",
+        "Collaborated cross-functionally to refine architecture, reducing release cycles from 72h to 24h"
+      ],
+      "color": "#4444ff"
+    },
+    {
+      "id": "exp-2",
+      "company": "UdrCrafts®",
+      "logo": "/images/companies/freelance.png",
+      "role": "Full Stack Developer",
+      "type": "Internship",
+      "startDate": "Nov 2025",
+      "endDate": "Apr 2026",
+      "duration": "6 months",
+      "location": "Bengaluru, India",
+      "description": "Modernized the existing codebase by migrating it to React.js and the MERN stack. Revamped the frontend using Tailwind CSS to build a clean, responsive, and user-friendly interface.",
+      "techStack": ["React.js", "MERN Stack", "Tailwind CSS", "CI/CD"],
+      "achievements": [
+        "Revamped the frontend using Tailwind CSS for a modern UI/UX",
+        "Managed deployment and implemented CI/CD pipelines",
+        "Wrote scalable, maintainable code bridging frontend and backend systems"
+      ],
+      "color": "#8844ff"
+    },
+    {
+      "id": "exp-3",
+      "company": "Microsoft",
+      "logo": "/images/companies/oss.png",
+      "role": "Secretary - Azure Developer Community",
+      "type": "Leadership",
+      "startDate": "Sep 2025",
+      "endDate": "Present",
+      "duration": "8 months",
+      "location": "Alliance University",
+      "description": "Driving the operational integrity of the Microsoft Azure ecosystem by bridging the gap between students, faculty, and Microsoft representatives.",
+      "techStack": ["Leadership", "Event Management", "Azure"],
+      "achievements": [
+        "Oversee the end-to-end execution of technical workshops and hackathons",
+        "Lead PR strategies to expand the community's industry footprint",
+        "Ensure structured governance and documentation"
+      ],
+      "color": "#00aaff"
+    },
+    {
+      "id": "exp-4",
+      "company": "BREYUS",
+      "logo": "/images/companies/startup.png",
+      "role": "Back End Developer",
+      "type": "Internship",
+      "startDate": "Aug 2025",
+      "endDate": "Oct 2025",
+      "duration": "3 months",
+      "location": "Bengaluru, India",
+      "description": "Built and maintained scalable server-side applications using Node.js, NestJS, and MongoDB. Designed RESTful APIs and handled backend user flows.",
+      "techStack": ["Node.js", "NestJS", "MongoDB", "REST APIs"],
+      "achievements": [
+        "Designed and managed RESTful APIs",
+        "Contributed to dashboard functionalities by managing endpoints",
+        "Optimized performance and ensured smooth frontend-backend communication"
+      ],
+      "color": "#00ffcc"
+    },
+    {
+      "id": "exp-5",
+      "company": "InternDev Pvt Ltd",
+      "logo": "/images/companies/freelance.png",
+      "role": "Frontend Web Developer Intern",
+      "type": "Internship",
+      "startDate": "Jan 2025",
+      "endDate": "Feb 2025",
+      "duration": "2 months",
+      "location": "Pune, India",
+      "description": "Developed a responsive Ticket Booking Platform with React & Tailwind, focusing on performance and modern UI.",
+      "techStack": ["React", "Tailwind CSS", "Bootstrap", "HTML/CSS/JS"],
+      "achievements": [
+        "Achieved 20% faster UI performance on the Ticket Booking Platform",
+        "Built 10+ reusable React components during two-week sprints",
+        "Implemented interactive elements, such as particle effects"
+      ],
+      "color": "#ffaa44"
+    }
+  ]
+}

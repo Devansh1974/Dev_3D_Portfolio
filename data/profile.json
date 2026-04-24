@@ -1,0 +1,37 @@
+{
+  "name": "Devansh Singh",
+  "firstName": "Devansh",
+  "lastName": "Singh",
+  "title": "Full Stack Developer",
+  "subtitle": "Software Product Engineering @ Alliance University",
+  "bio": "Hi, I'm Devansh Singh – a passionate MERN Stack Web Developer and problem solver who loves turning ideas into powerful, user-friendly applications. Currently pursuing my B.Tech in Software Product Engineering at Alliance University (in collaboration with Kalvium), I specialize in building scalable full-stack solutions that blend seamless front-end experiences with efficient back-end systems.",
+  "philosophy": "I'm a constant learner who thrives on exploring emerging technologies and improving my problem-solving skills.",
+  "email": "devanshsingh1974@gmail.com",
+  "phone": "+91 9956606331",
+  "location": "Bengaluru, India",
+  "city": "Bengaluru",
+  "available": true,
+  "availabilityText": "Open to opportunities",
+  "yearsExperience": 2,
+  "projectsCount": 10,
+  "certificationsCount": 5,
+  "socials": {
+    "github": "https://github.com/Devansh1974",
+    "githubUsername": "Devansh1974",
+    "linkedin": "https://www.linkedin.com/in/devanshsingh2006",
+    "leetcode": "https://leetcode.com/devansh1974",
+    "leetcodeUsername": "devansh1974",
+    "twitter": "",
+    "email": "mailto:devanshsingh1974@gmail.com"
+  },
+  "resume": "/resume.pdf",
+  "interests": [
+    "Full Stack Dev",
+    "DSA & Algorithms",
+    "Python & Java",
+    "React & Node.js",
+    "AI/ML Integrations",
+    "Problem Solving",
+    "Cloud Computing"
+  ]
+}
