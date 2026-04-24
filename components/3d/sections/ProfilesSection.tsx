@@ -40,7 +40,7 @@ function GitHubPanel() {
         <boxGeometry args={[4.5, 6, 0.05]} />
         <meshPhysicalMaterial color="#0d0d1a" metalness={0.1} roughness={0.1} transmission={0.3} transparent opacity={0.9} />
       </mesh>
-      <Html center distanceFactor={6} style={{ pointerEvents: 'all' }}>
+      <Html transform center distanceFactor={6} style={{ pointerEvents: 'all' }}>
         <div style={{ width: 320, padding: 20, background: 'rgba(0,0,0,0.9)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 16, backdropFilter: 'blur(10px)' }}>
           {/* Header */}
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 16 }}>
@@ -117,7 +117,7 @@ function GitHubPanel() {
         </div>
       </Html>
       {/* Platform icon floating above */}
-      <Html position={[0, 3.5, 0.1]} center style={{ pointerEvents: 'none' }}>
+      <Html transform position={[0, 3.5, 0.1]} center style={{ pointerEvents: 'none' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <FaGithub size={20} color="#fff" />
           <span style={{ fontSize: 11, color: '#888', textTransform: 'uppercase', letterSpacing: '0.1em' }}>GitHub</span>
@@ -136,7 +136,7 @@ function LeetCodePanel() {
         <boxGeometry args={[4.5, 6, 0.05]} />
         <meshPhysicalMaterial color="#0d1a0d" metalness={0.1} roughness={0.1} transmission={0.3} transparent opacity={0.9} />
       </mesh>
-      <Html center distanceFactor={6} style={{ pointerEvents: 'all' }}>
+      <Html transform center distanceFactor={6} style={{ pointerEvents: 'all' }}>
         <div style={{ width: 300, padding: 20, background: 'rgba(0,0,0,0.9)', border: '1px solid rgba(255,170,0,0.2)', borderRadius: 16, backdropFilter: 'blur(10px)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 16 }}>
             <FaCode size={24} color="#ffaa00" />
@@ -203,7 +203,7 @@ function LeetCodePanel() {
           )}
         </div>
       </Html>
-      <Html position={[0, 3.5, 0.1]} center style={{ pointerEvents: 'none' }}>
+      <Html transform position={[0, 3.5, 0.1]} center style={{ pointerEvents: 'none' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <FaCode size={20} color="#ffaa00" />
           <span style={{ fontSize: 11, color: '#888', textTransform: 'uppercase', letterSpacing: '0.1em' }}>LeetCode</span>
@@ -220,7 +220,7 @@ function LinkedInPanel() {
         <boxGeometry args={[4.5, 6, 0.05]} />
         <meshPhysicalMaterial color="#0d1520" metalness={0.1} roughness={0.1} transmission={0.3} transparent opacity={0.9} />
       </mesh>
-      <Html center distanceFactor={6} style={{ pointerEvents: 'all' }}>
+      <Html transform center distanceFactor={6} style={{ pointerEvents: 'all' }}>
         <div style={{ width: 300, padding: 20, background: 'rgba(0,0,0,0.9)', border: '1px solid rgba(0,119,181,0.3)', borderRadius: 16, backdropFilter: 'blur(10px)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 16 }}>
             <FaLinkedin size={28} color="#0077b5" />
@@ -262,7 +262,7 @@ function LinkedInPanel() {
           </a>
         </div>
       </Html>
-      <Html position={[0, 3.5, 0.1]} center style={{ pointerEvents: 'none' }}>
+      <Html transform position={[0, 3.5, 0.1]} center style={{ pointerEvents: 'none' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <FaLinkedin size={20} color="#0077b5" />
           <span style={{ fontSize: 11, color: '#888', textTransform: 'uppercase', letterSpacing: '0.1em' }}>LinkedIn</span>
@@ -275,7 +275,7 @@ function LinkedInPanel() {
 export default function ProfilesSection() {
   return (
     <group>
-      <Html position={[0, 5, Z]} center>
+      <Html transform position={[0, 5, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: COLORS.cosmicWhite, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>07</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, color: '#fff' }}>Coding Profiles</h2>

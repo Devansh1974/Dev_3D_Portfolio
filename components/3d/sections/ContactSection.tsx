@@ -142,7 +142,7 @@ function SocialPlanet({ angle, radius, speed, color, icon, label, url }: {
         <torusGeometry args={[0.35, 0.01, 4, 32]} />
         <meshBasicMaterial color={color} transparent opacity={0.4} />
       </mesh>
-      <Html center distanceFactor={3} style={{ pointerEvents: 'none' }}>
+      <Html transform center distanceFactor={3} style={{ pointerEvents: 'none' }}>
         <div style={{ color, fontSize: 14, marginBottom: 2 }}>{icon}</div>
         {hovered && (
           <div style={{ fontSize: 9, color: '#fff', background: 'rgba(0,0,0,0.8)', padding: '2px 6px', borderRadius: 4, whiteSpace: 'nowrap', marginTop: 4 }}>
@@ -301,7 +301,7 @@ export default function ContactSection() {
   return (
     <group>
       {/* Section header */}
-      <Html position={[0, 6, Z]} center>
+      <Html transform position={[0, 6, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: '#ff6644', letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>10</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #ff6644, #ff3300)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
@@ -324,7 +324,7 @@ export default function ContactSection() {
 
       {/* Contact form */}
       <Float speed={0.5} floatIntensity={0.1} rotationIntensity={0.03}>
-        <Html position={[-7, 0, Z]} center>
+        <Html transform position={[-7, 0, Z]} center>
           <div className="glass" style={{ width: 360, padding: 24 }}>
             <h3 style={{ fontSize: 18, fontWeight: 800, color: '#fff', marginBottom: 4 }}>
               Start a Conversation
@@ -339,7 +339,7 @@ export default function ContactSection() {
 
       {/* Direct contact info */}
       <Float speed={0.6} floatIntensity={0.15} rotationIntensity={0.03}>
-        <Html position={[7, 0, Z]} center>
+        <Html transform position={[7, 0, Z]} center>
           <div className="glass" style={{ width: 240, padding: 20 }}>
             <h4 style={{ fontSize: 14, fontWeight: 700, color: '#fff', marginBottom: 14 }}>Direct Contact</h4>
             {[

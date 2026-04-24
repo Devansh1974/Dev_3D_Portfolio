@@ -71,7 +71,7 @@ function MedalMesh({ cert, position }: { cert: Cert; position: [number, number, 
       </group>
 
       {/* Always-visible label */}
-      <Html position={[0, -0.8, 0]} center style={{ pointerEvents: 'none' }}>
+      <Html transform position={[0, -0.8, 0]} center style={{ pointerEvents: 'none' }}>
         <div style={{ textAlign: 'center', maxWidth: 120 }}>
           <p style={{ fontSize: 9, fontWeight: 700, color: '#fff', textAlign: 'center', lineHeight: 1.3 }}>{cert.name}</p>
           <p style={{ fontSize: 8, color: cert.badgeColor, marginTop: 2 }}>{cert.issuer}</p>
@@ -80,7 +80,7 @@ function MedalMesh({ cert, position }: { cert: Cert; position: [number, number, 
 
       {/* Expanded detail */}
       {expanded && (
-        <Html position={[0, 2, 0]} center style={{ pointerEvents: 'all' }}>
+        <Html transform position={[0, 2, 0]} center style={{ pointerEvents: 'all' }}>
           <div className="glass" style={{ width: 300, padding: 20 }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 }}>
               <div>
@@ -137,7 +137,7 @@ export default function CertificationsSection() {
   return (
     <group>
       {/* Section header */}
-      <Html position={[0, 5, Z]} center>
+      <Html transform position={[0, 5, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: COLORS.starGold, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>06</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #ffcc44, #ff8844)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
@@ -147,7 +147,7 @@ export default function CertificationsSection() {
       </Html>
 
       {/* Filter tabs */}
-      <Html position={[0, 3.8, Z]} center>
+      <Html transform position={[0, 3.8, Z]} center>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
           {categories.map((cat) => (
             <button
@@ -181,7 +181,7 @@ export default function CertificationsSection() {
       ))}
 
       {/* Count badge */}
-      <Html position={[0, -4.5, Z]} center>
+      <Html transform position={[0, -4.5, Z]} center>
         <div className="glass px-4 py-2" style={{ display: 'flex', alignItems: 'center', gap: 8, pointerEvents: 'none' }}>
           <Shield size={14} color={COLORS.starGold} />
           <span style={{ fontSize: 12, color: '#ccc' }}>

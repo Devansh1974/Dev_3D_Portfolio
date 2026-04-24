@@ -78,7 +78,7 @@ function ProjectCard({
       </mesh>
 
       {/* Card HTML content */}
-      <Html center distanceFactor={8} style={{ pointerEvents: 'all' }}>
+      <Html transform center distanceFactor={8} style={{ pointerEvents: 'all' }}>
         <div
           style={{
             width: expanded ? 360 : 260,
@@ -191,7 +191,7 @@ export default function ProjectsSection() {
   return (
     <group>
       {/* Section header */}
-      <Html position={[0, 4.5, Z]} center>
+      <Html transform position={[0, 4.5, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: COLORS.neonTeal, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>03</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #00ffcc, #4444ff)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
@@ -201,7 +201,7 @@ export default function ProjectsSection() {
       </Html>
 
       {/* Filter bar */}
-      <Html position={[0, 3.5, Z]} center>
+      <Html transform position={[0, 3.5, Z]} center>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
           {categories.map((cat) => (
             <button

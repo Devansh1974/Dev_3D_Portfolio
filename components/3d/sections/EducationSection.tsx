@@ -70,7 +70,7 @@ function CGPARing({ cgpa }: { cgpa: string }) {
         <torusGeometry args={[2, 0.08, 8, Math.max(3, Math.round(100 * pct))]} />
         <meshBasicMaterial color={COLORS.deepPurple} />
       </mesh>
-      <Html position={[0, 0, 0]} center style={{ pointerEvents: 'none' }}>
+      <Html transform position={[0, 0, 0]} center style={{ pointerEvents: 'none' }}>
         <div style={{ textAlign: 'center' }}>
           <div style={{ fontSize: 22, fontWeight: 800, color: '#fff' }}>{cgpa}</div>
           <div style={{ fontSize: 9, color: '#888', textTransform: 'uppercase', letterSpacing: '0.1em' }}>CGPA</div>
@@ -85,7 +85,7 @@ export default function EducationSection() {
 
   return (
     <group>
-      <Html position={[0, 5, Z]} center>
+      <Html transform position={[0, 5, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: COLORS.deepPurple, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>08</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #8844ff, #4444ff)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
@@ -99,7 +99,7 @@ export default function EducationSection() {
 
       {/* Main education card */}
       <Float speed={1} floatIntensity={0.2} rotationIntensity={0.05}>
-        <Html position={[3, 0.5, Z]} center>
+        <Html transform position={[3, 0.5, Z]} center>
           <div className="glass" style={{ width: 320, padding: 24 }}>
             <div style={{ display: 'flex', alignItems: 'flex-start', gap: 12, marginBottom: 16 }}>
               <GraduationCap size={28} color={COLORS.deepPurple} />
@@ -150,7 +150,7 @@ export default function EducationSection() {
         const r = 6;
         return (
           <Float key={course} speed={0.5 + i * 0.05} floatIntensity={0.15} rotationIntensity={0.05}>
-            <Html position={[Math.cos(angle) * r - 3, Math.sin(angle) * r * 0.4, Z + Math.sin(angle) * r * 0.3]} center>
+            <Html transform position={[Math.cos(angle) * r - 3, Math.sin(angle) * r * 0.4, Z + Math.sin(angle) * r * 0.3]} center>
               <div className="skill-badge" style={{ fontSize: 9, background: 'rgba(136,68,255,0.15)', borderColor: 'rgba(136,68,255,0.3)', color: '#bb88ff', pointerEvents: 'none' }}>
                 {course}
               </div>

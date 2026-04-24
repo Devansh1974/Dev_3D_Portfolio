@@ -97,7 +97,7 @@ export default function AboutSection() {
 
       {/* Bio card */}
       <Float speed={1.2} floatIntensity={0.3} rotationIntensity={0.1}>
-        <Html position={[2.5, 0.5, Z]} center>
+        <Html transform position={[2.5, 0.5, Z]} center>
           <div className="glass" style={{ width: 320, padding: '24px', maxHeight: 400, overflow: 'hidden' }}>
             <div style={{ marginBottom: 16 }}>
               <h2 style={{ fontSize: 20, fontWeight: 800, color: '#fff', marginBottom: 4 }}>
@@ -127,7 +127,7 @@ export default function AboutSection() {
         { pos: [-5.5, -2.5, Z], icon: '🚀', label: 'Status', value: 'Open to Opportunities' },
       ].map(({ pos, icon, label, value }) => (
         <Float key={label} speed={1} floatIntensity={0.2} rotationIntensity={0.05}>
-          <Html position={pos as [number, number, number]} center>
+          <Html transform position={pos as [number, number, number]} center>
             <div className="glass px-3 py-2 flex items-center gap-3" style={{ minWidth: 180, fontSize: 12 }}>
               <span style={{ fontSize: 18 }}>{icon}</span>
               <div>
@@ -147,7 +147,7 @@ export default function AboutSection() {
         const y = Math.sin(angle) * 1.5;
         return (
           <Float key={interest} speed={0.8 + i * 0.1} floatIntensity={0.2} rotationIntensity={0.1}>
-            <Html position={[x - 3.5, y + (i % 2 === 0 ? 3.5 : -3.5), Z]} center>
+            <Html transform position={[x - 3.5, y + (i % 2 === 0 ? 3.5 : -3.5), Z]} center>
               <div
                 className="skill-badge"
                 style={{
@@ -165,7 +165,7 @@ export default function AboutSection() {
       })}
 
       {/* Section label */}
-      <Html position={[0, 4, Z]} center>
+      <Html transform position={[0, 4, Z]} center>
         <div style={{ textAlign: 'center' }}>
           <p style={{ fontSize: 10, color: COLORS.deepPurple, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>02</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #8844ff, #4444ff)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>

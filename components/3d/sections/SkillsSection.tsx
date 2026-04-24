@@ -57,7 +57,7 @@ function SkillNode({ skill, position, color, categoryName }: SkillNodeProps) {
         />
       </mesh>
       {hovered && (
-        <Html position={[position[0], position[1] + radius + 0.3, position[2]]} center>
+        <Html transform position={[position[0], position[1] + radius + 0.3, position[2]]} center>
           <div className="glass" style={{ padding: '10px 14px', minWidth: 140, pointerEvents: 'none' }}>
             <div style={{ fontSize: 13, fontWeight: 800, color: '#fff', marginBottom: 4 }}>{skill.name}</div>
             <div style={{ fontSize: 10, color: '#888', marginBottom: 6 }}>{categoryName} • {skill.yearsExp}y exp</div>
@@ -85,7 +85,7 @@ function CategoryCenter({ name, color, position }: { name: string; color: string
         <sphereGeometry args={[0.3, 32, 32]} />
         <meshPhysicalMaterial color={color} emissive={color} emissiveIntensity={0.6} metalness={0.5} roughness={0.2} />
       </mesh>
-      <Html position={[position[0], position[1] + 0.6, position[2]]} center>
+      <Html transform position={[position[0], position[1] + 0.6, position[2]]} center>
         <div style={{ fontSize: 11, fontWeight: 800, color, textTransform: 'uppercase', letterSpacing: '0.1em', textShadow: `0 0 10px ${color}`, whiteSpace: 'nowrap', pointerEvents: 'none' }}>
           {name}
         </div>
@@ -127,7 +127,7 @@ export default function SkillsSection() {
   return (
     <group>
       {/* Section header */}
-      <Html position={[0, 5, Z]} center>
+      <Html transform position={[0, 5, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: COLORS.electricIndigo, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>04</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #4444ff, #8844ff)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
@@ -166,7 +166,7 @@ export default function SkillsSection() {
       ))}
 
       {/* Legend */}
-      <Html position={[-7, -3.5, Z]} center>
+      <Html transform position={[-7, -3.5, Z]} center>
         <div className="glass" style={{ padding: '16px 20px', minWidth: 220 }}>
           <p style={{ fontSize: 10, color: '#888', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: 10 }}>
             {totalSkills} technologies across {categories.length} categories

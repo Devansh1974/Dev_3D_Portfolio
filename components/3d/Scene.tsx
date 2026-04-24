@@ -93,18 +93,16 @@ function CursorSphere() {
 
 // Wrapper to hide sections when they are far from the camera
 function SectionWrapper({ z, children }: { z: number, children: React.ReactNode }) {
-  // Use state to physically unmount the HTML from the DOM
-  const [visible, setVisible] = useState(z === 0);
+  const ref = useRef<THREE.Group>(null);
   
   useFrame(({ camera }) => {
-    // Show section only if camera is within 30 units of it
-    const isVisible = Math.abs(camera.position.z - z) < 30;
-    if (visible !== isVisible) {
-      setVisible(isVisible);
+    if (ref.current) {
+      // Show section only if camera is within 35 units of it
+      ref.current.visible = Math.abs(camera.position.z - z) < 35;
     }
   });
   
-  return visible ? <group>{children}</group> : null;
+  return <group ref={ref}>{children}</group>;
 }
 
 // All 3D content inside ScrollControls

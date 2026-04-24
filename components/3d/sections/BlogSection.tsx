@@ -76,7 +76,7 @@ function BlogCard({ blog, position, index }: {
         <meshPhysicalMaterial color={platformColor} emissive={platformColor} emissiveIntensity={0.3} />
       </mesh>
 
-      <Html center distanceFactor={5} style={{ pointerEvents: 'all' }}>
+      <Html transform center distanceFactor={5} style={{ pointerEvents: 'all' }}>
         <div
           style={{ display: 'flex', gap: 0, cursor: 'pointer' }}
           onClick={() => window.open(blog.url, '_blank')}
@@ -136,7 +136,7 @@ export default function BlogSection() {
 
   return (
     <group>
-      <Html position={[0, 4.5, Z]} center>
+      <Html transform position={[0, 4.5, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: COLORS.neonTeal, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>09</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #00ffcc, #4444ff)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
@@ -151,7 +151,7 @@ export default function BlogSection() {
         </Float>
       ))}
 
-      <Html position={[0, -4, Z]} center>
+      <Html transform position={[0, -4, Z]} center>
         <div className="glass px-4 py-2" style={{ pointerEvents: 'none' }}>
           <p style={{ fontSize: 12, color: '#888' }}>
             Hover to preview • Click to read

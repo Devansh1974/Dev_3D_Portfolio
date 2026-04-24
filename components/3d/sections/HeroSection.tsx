@@ -30,7 +30,7 @@ function BackgroundRing({ radius, color, rotationSpeed, tiltX = 0, tiltZ = 0 }: 
 // Floating name display using HTML
 function FloatingName({ visible }: { visible: boolean }) {
   return (
-    <Html position={[0, 1.2, Z]} center>
+    <Html transform position={[0, 1.2, Z]} center>
       <div style={{
         textAlign: 'center',
         pointerEvents: 'none',
@@ -105,7 +105,7 @@ function ActionOrb({
           emissiveIntensity={hovered ? 0.8 : 0.3}
         />
       </mesh>
-      <Html center distanceFactor={4} style={{ pointerEvents: 'none' }}>
+      <Html transform center distanceFactor={4} style={{ pointerEvents: 'none' }}>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, color: '#fff' }}>
           <div style={{ fontSize: 18 }}>{icon}</div>
           {hovered && (
@@ -195,7 +195,7 @@ export default function HeroSection() {
         <>
           {/* Role badge */}
           <Float speed={1.5} floatIntensity={0.3} rotationIntensity={0.1}>
-            <Html position={[0, -1.5, Z]} center>
+            <Html transform position={[0, -1.5, Z]} center>
               <div style={{
                 display: 'flex',
                 alignItems: 'center',
@@ -216,7 +216,7 @@ export default function HeroSection() {
 
           {/* Location */}
           <Float speed={1.2} floatIntensity={0.25} rotationIntensity={0.05}>
-            <Html position={[-3.5, 0.5, Z]} center>
+            <Html transform position={[-3.5, 0.5, Z]} center>
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '6px 14px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 999, fontSize: 12, color: '#aaa' }}>
                 <span>📍</span> India
               </div>
@@ -225,7 +225,7 @@ export default function HeroSection() {
 
           {/* Available badge */}
           <Float speed={1.8} floatIntensity={0.2} rotationIntensity={0.1}>
-            <Html position={[3.5, 0.5, Z]} center>
+            <Html transform position={[3.5, 0.5, Z]} center>
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '6px 14px', background: 'rgba(0,255,204,0.08)', border: '1px solid rgba(0,255,204,0.3)', borderRadius: 999, fontSize: 12 }}>
                 <div style={{ width: 6, height: 6, borderRadius: '50%', background: '#00ffcc', boxShadow: '0 0 8px #00ffcc', animation: 'pulse-glow 2s infinite' }} />
                 <span style={{ color: '#00ffcc', fontWeight: 600 }}>Open to opportunities</span>
@@ -235,7 +235,7 @@ export default function HeroSection() {
 
           {/* Stats row */}
           <Float speed={1} floatIntensity={0.15} rotationIntensity={0.05}>
-            <Html position={[0, -2.8, Z]} center>
+            <Html transform position={[0, -2.8, Z]} center>
               <div style={{ display: 'flex', gap: 12 }}>
                 {[['12+', 'Projects'], ['6+', 'Certifications'], ['2+', 'Yrs Exp']].map(([num, label]) => (
                   <div key={label} style={{
@@ -291,7 +291,7 @@ export default function HeroSection() {
 
       {/* Scroll hint */}
       {showScroll && (
-        <Html position={[0, -4.5, Z]} center style={{ pointerEvents: 'none' }}>
+        <Html transform position={[0, -4.5, Z]} center style={{ pointerEvents: 'none' }}>
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, opacity: 0.8, pointerEvents: 'none' }}>
             <span style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.3em', color: '#fff', textTransform: 'uppercase', textShadow: '0 0 10px rgba(68,68,255,0.8)' }}>Scroll Down to Explore</span>
             <ChevronDown size={28} color="#fff" style={{ animation: 'float 2s ease-in-out infinite', filter: 'drop-shadow(0 0 8px rgba(68,68,255,0.8))' }} />

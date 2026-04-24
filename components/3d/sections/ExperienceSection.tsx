@@ -73,7 +73,7 @@ function ExperienceNode({
         />
       </mesh>
 
-      <Html center distanceFactor={8} style={{ pointerEvents: 'all' }}>
+      <Html transform center distanceFactor={8} style={{ pointerEvents: 'all' }}>
         <div
           style={{
             width: expanded ? 380 : 300,
@@ -164,7 +164,7 @@ export default function ExperienceSection() {
   return (
     <group>
       {/* Section header */}
-      <Html position={[0, 5, Z]} center>
+      <Html transform position={[0, 5, Z]} center>
         <div style={{ textAlign: 'center', pointerEvents: 'none' }}>
           <p style={{ fontSize: 10, color: COLORS.warmAmber, letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: 4 }}>05</p>
           <h2 style={{ fontSize: 28, fontWeight: 800, background: 'linear-gradient(135deg, #ffaa44, #ff8844)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
@@ -183,7 +183,7 @@ export default function ExperienceSection() {
 
       {/* Timeline labels */}
       {experiences.map((exp, i) => (
-        <Html key={`label-${exp.id}`} position={[positions[i][0] + 2.5, positions[i][1], positions[i][2]]} center>
+        <Html transform key={`label-${exp.id}`} position={[positions[i][0] + 2.5, positions[i][1], positions[i][2]]} center>
           <div style={{ fontSize: 10, color: '#555', whiteSpace: 'nowrap', pointerEvents: 'none' }}>
             {exp.startDate}
           </div>
